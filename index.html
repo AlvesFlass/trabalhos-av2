@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Controle de Feedback</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <h1>Controle de Feedback de Serviços</h1>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Enviar Feedback</h2>
+
+      <form id="form">
+        <label for="nome">Nome</label>
+        <input id="nome" required>
+
+        <label for="email">E-mail</label>
+        <input id="email" type="email" required>
+
+        <label for="servico">Serviço</label>
+        <input id="servico" required>
+
+        <label for="nota">Nota (1 a 5)</label>
+        <input id="nota" type="number" min="1" max="5" required>
+
+        <label for="comentario">Comentário</label>
+        <textarea id="comentario" rows="3"></textarea>
+
+        <button>Enviar</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Feedbacks Recebidos</h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Nome</th>
+            <th>Serviço</th>
+            <th>Nota</th>
+            <th>Comentário</th>
+          </tr>
+        </thead>
+        <tbody id="lista"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
